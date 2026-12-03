@@ -1,0 +1,11 @@
+# Nix / devenv / direnv
+.devenv/
+.direnv/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Puzzle inputs (not to be shared)
+data.*
